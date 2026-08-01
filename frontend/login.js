@@ -13,7 +13,7 @@ async function submitLogin() {
 
     try {
 
-        const response = await fetch("http://localhost:4000/v1/user/login", {
+        const response = await fetch("https://travel-weather-guide-api.onrender.com/v1/user/login", {
 
             method: "POST",
 
@@ -88,7 +88,7 @@ async function updatePassword() {
         return;
     }
     try {
-        const response = await fetch("http://localhost:4000/v1/user/resetPassword", {
+        const response = await fetch("https://travel-weather-guide-api.onrender.com/v1/user/resetPassword", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"

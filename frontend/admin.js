@@ -10,31 +10,31 @@ function loadUsers() {
 
     const token = localStorage.getItem("token");
 
-    fetch("http://localhost:4000/v1/user/list", {
-            method: "GET",
-            headers: { token: token }
-        })
-        .then(res => res.json())
-        .then(data => {
+    fetch(https: //travel-weather-guide-api.onrender.com/v1/user/list", {
+        method: "GET",
+        headers: { token: token }
+    })
+.then(res => res.json())
+    .then(data => {
 
-            userList = [];
+        userList = [];
 
-            for (let i = 0; i < data.data.length; i++) {
+        for (let i = 0; i < data.data.length; i++) {
 
-                let u = data.data[i];
+            let u = data.data[i];
 
-                userList.push({
-                    id: u._id,
-                    fname: u.username,
-                    lname: "",
-                    email: u.email,
-                    role: u.role === "admin" ? "Admin" : "Viewer"
-                });
-            }
+            userList.push({
+                id: u._id,
+                fname: u.username,
+                lname: "",
+                email: u.email,
+                role: u.role === "admin" ? "Admin" : "Viewer"
+            });
+        }
 
-            showTable();
+        showTable();
 
-        });
+    });
 }
 
 
@@ -108,7 +108,7 @@ function saveUser() {
         return;
     }
 
-    fetch("http://localhost:4000/v1/user/register", {
+    fetch("https://travel-weather-guide-api.onrender.com/v1/user/register", {
 
             method: "POST",
 
@@ -162,7 +162,7 @@ function deleteUser() {
 
     const token = localStorage.getItem("token");
 
-    fetch("http://localhost:4000/v1/user/delete/" + userToDelete, {
+    fetch("https://travel-weather-guide-api.onrender.com/v1/user/delete/" + userToDelete, {
             method: "DELETE",
             headers: { token: token }
         })

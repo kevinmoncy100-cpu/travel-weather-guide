@@ -70,7 +70,7 @@ function validateForm() {
         role: "user"
     };
 
-    fetch("http://localhost:4000/v1/user/register", {
+    fetch("https://travel-weather-guide-api.onrender.com/v1/user/register", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
